@@ -26,3 +26,15 @@
 - Added project documentation templates
 - Configured Git repository
 - Initialized GitHub repository
+
+## v0.3.0 — Data Cleaning Pipeline
+
+### Added
+
+- Implemented reusable data cleaning pipeline
+- Added missing value handling using median and mode imputation
+- Added duplicate row removal
+- Added whitespace trimming for text columns
+- Optimized categorical columns using pandas category dtype
+- Added cleaned dataset export
+- Added cleaning report generation
