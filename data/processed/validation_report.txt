@@ -1,0 +1,99 @@
+============================================================
+DATASET LOADED SUCCESSFULLY:
+============================================================
+File  : tech_advertising_campaigns_dataset.csv
+Rows  : 10,000
+Columns : 41
+
+============================================================
+DATASET OVERVIEW
+============================================================
+Rows  : 10,000
+Columns : 41
+Memory Usage : 11.77 MB
+DataTypes
+------------------------------
+str            : 19
+float64        : 11
+int64          : 9
+bool           : 2
+
+============================================================
+MISSING VALUE ANALYSIS
+============================================================
+No missing values detected.
+
+PASS
+
+============================================================
+DUPLICATE ANALYSIS
+============================================================
+Duplicate Rows      : 0 (0.00%)
+
+PASS
+
+============================================================
+BUSINESS RULE VALIDATION
+============================================================
+Rule   : Campaign IDs must be unique
+Status : PASS
+
+Rule   : Clicks must not exceed impressions.
+Status : PASS
+
+Rule   : Conversions must not exceed clicks.
+Status : PASS
+
+Rule   : Ad Spend must be non-negative
+Status : PASS
+
+Rule   : Revenue must be non-negative
+Status : PASS
+
+Rule   : Cost Per Click (CPC) must be non-negative
+Status : PASS
+
+Rule   : Cost Per Acquisition (CPA) must be non-negative
+Status : PASS
+
+Rule   : Return On Ad Spend (ROAS) must be non-negative
+Status : PASS
+
+Rule   : Click Through Rate (CTR) must be between 0 and 100
+Status : PASS
+
+Rule   : Conversion Rate must be between 0 and 100
+Status : PASS
+
+Rule   : Bounce Rate must be between 0 and 100
+Status : PASS
+
+Rule   : Click Through Rate (CTR) formula validation
+Status : PASS
+
+Rule   : Conversion Rate formula validation
+Status : PASS
+
+Rule   : Cost Per Click (CPC) formula validation
+Status : PASS
+
+Rule   : Cost Per Acquisition (CPA) formula validation
+Status : PASS
+
+Rule   : Return On Ad Spend (ROAS) formula validation
+Status : PASS
+
+Rule   : Profit formula validation
+Status : PASS
+
+
+============================================================
+VALIDATION SUMMARY
+============================================================
+PASS     : 17
+WARNING  : 0
+FAIL     : 0
+
+Overall Status : PASS
+
+Dataset passed all validation checks.
