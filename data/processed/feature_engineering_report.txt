@@ -1,0 +1,63 @@
+============================================================
+DATASET LOADED SUCCESSFULLY:
+============================================================
+File  : cleaned_tech_advertising_campaigns.csv
+Rows  : 10,000
+Columns : 41
+
+============================================================
+PROFIT MARGIN
+============================================================
+Profit margin calculated successfully.
+
+============================================================
+ROAS CATEGORY
+============================================================
+ROAS categories created successfully.
+
+============================================================
+CTR CATEGORY
+============================================================
+CTR categories created successfully.
+
+============================================================
+QUALITY SCORE CATEGORY
+============================================================
+Quality score categories created successfully.
+
+============================================================
+TIME SLOT
+============================================================
+Time slot feature created successfully.
+
+============================================================
+ENGAGEMENT CATEGORY
+============================================================
+Engagement categories created successfully.
+
+============================================================
+CAMPAIGN STAGE
+============================================================
+Campaign stage feature created successfully.
+
+============================================================
+FEATURE ENGINEERING SUMMARY
+============================================================
+New Features Created:
+1. profit_margin_percentage
+2. roas_category
+3. ctr_category
+4. quality_score_category
+5. time_slot
+6. engagement_category
+7. campaign_stage
+
+Feature engineering completed successfully.
+============================================================
+
+============================================================
+SAVING FEATURE ENGINEERED DATASET
+============================================================
+Dataset saved successfully to: D:\Portfolio Projects\Digital-Advertising-Campaign-Analytics\data\processed\featured_tech_advertising_campaigns.csv
+Total Rows    : 10,000
+Total Columns : 48
