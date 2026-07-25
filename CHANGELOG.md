@@ -1,5 +1,22 @@
 # Changelog
 
+
+## [v0.9.0] - Business Queries
+
+### Added
+
+- Added `04_business_queries.sql` to analyze advertising campaign performance across key business dimensions.
+- Implemented platform performance analysis with campaign, financial, and marketing KPIs.
+- Added industry-level performance analysis to compare profitability, ROAS, CPA, and conversion efficiency.
+- Implemented campaign objective analysis to evaluate the effectiveness of different marketing goals.
+- Added target audience analysis to identify the highest-performing customer segments.
+- Implemented device performance analysis to compare campaign results across different devices.
+- Added geographic performance analysis to evaluate advertising effectiveness by location.
+- Implemented seasonal performance analysis to identify trends in campaign performance across seasons.
+- Added a Top Performing Campaigns report using Common Table Expressions (CTEs) and `ROW_NUMBER()` window function.
+- Used weighted KPI calculations based on aggregate metrics to provide accurate business insights.
+- Organized analytical queries into business-focused sections with descriptive documentation.
+
 ## [v0.8.0] - KPI Queries
 
 ### Added
