@@ -1,5 +1,19 @@
 # Changelog
 
+
+## [v0.6.0] - SQL Database Schema
+
+### Added
+
+- Created the initial SQL schema for the **Digital Advertising Campaign Analytics** database.
+- Added `01_schema.sql` to define the database structure.
+- Designed the `advertising_campaigns` table with appropriate data types and constraints.
+- Added a primary key on `campaign_id` to ensure record uniqueness.
+- Included fields for campaign information, audience attributes, performance metrics, and engineered features.
+- Added support for derived business metrics including **CTR, CPC, CPA, ROAS, Profit, and Profit Margin**.
+- Organized the schema with descriptive comments and logical sections to improve readability and maintainability.
+
+
 ## v0.5.0 — SQL Database ETL Pipeline
 
 ### Added
