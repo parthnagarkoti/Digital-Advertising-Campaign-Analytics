@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.7.0] - SQL Validation
+
+### Added
+
+- Added `02_validation.sql` for post-import database validation.
+- Implemented a validation dashboard to summarize dataset integrity.
+- Added business rule validation for spend, revenue, impressions, clicks, and conversions.
+- Verified engineered metrics (CTR, CPC, CPA, and ROAS) against their calculated values.
+- Added data range validation for key performance metrics.
+- Included investigation queries to identify records violating business rules.
+- Documented the validation workflow with structured sections and descriptive comments.
 
 ## [v0.6.0] - SQL Database Schema
 
