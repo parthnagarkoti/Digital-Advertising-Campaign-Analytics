@@ -1,5 +1,60 @@
 # Changelog
 
+## v0.5.0 — SQL Database ETL Pipeline
+
+### Added
+
+- Implemented automated MySQL ETL pipeline
+- Added feature engineered dataset loading
+- Added MySQL server connection management
+- Added automated database creation
+- Added automated database selection
+- Added relational table creation with optimized schema
+- Implemented bulk data loading using `executemany()`
+- Added dynamic SQL query generation with parameterized placeholders
+- Added automatic table refresh using `TRUNCATE TABLE`
+- Added data import verification using SQL row count validation
+- Added reusable SQL database reporting system
+- Added database report export to text file
+- Added graceful MySQL cursor and connection cleanup
+
+---
+
+## v0.4.0 — Feature Engineering Pipeline
+
+### Added
+
+- Implemented reusable feature engineering pipeline
+- Engineered key digital marketing KPIs (CTR, CPC, Conversion Rate, CPA, ROAS)
+- Added revenue-based profit calculation
+- Added profit margin percentage feature
+- Generated budget tier categorization
+- Added campaign quality score categorization
+- Added CTR performance categorization
+- Added ROAS performance categorization
+- Created campaign stage feature
+- Added engagement category feature
+- Generated campaign time slot feature
+- Added quarter and campaign day features
+- Exported feature engineered dataset
+- Added feature engineering report generation
+
+---
+
+## v0.3.0 — Data Cleaning Pipeline
+
+### Added
+
+- Implemented reusable data cleaning pipeline
+- Added missing value handling using median and mode imputation
+- Added duplicate row removal
+- Added whitespace trimming for text columns
+- Optimized categorical columns using pandas category dtype
+- Added cleaned dataset export
+- Added cleaning report generation
+
+---
+
 ## v0.2.0 — Data Validation Pipeline
 
 ### Added
@@ -26,15 +81,3 @@
 - Added project documentation templates
 - Configured Git repository
 - Initialized GitHub repository
-
-## v0.3.0 — Data Cleaning Pipeline
-
-### Added
-
-- Implemented reusable data cleaning pipeline
-- Added missing value handling using median and mode imputation
-- Added duplicate row removal
-- Added whitespace trimming for text columns
-- Optimized categorical columns using pandas category dtype
-- Added cleaned dataset export
-- Added cleaning report generation

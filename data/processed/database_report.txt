@@ -1,0 +1,16 @@
+============================================================
+SQL DATABASE REPORT
+============================================================
+
+Dataset Loaded      : True
+Database Connected  : True
+Database Created    : True
+Table Created       : True
+Data Inserted       : True
+
+Rows Loaded         : 10000
+Columns Loaded      : 48
+Rows Imported       : 10000
+Columns Imported    : 48
+
+Verification Passed : True
