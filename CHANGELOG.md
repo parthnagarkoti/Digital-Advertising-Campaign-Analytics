@@ -1,5 +1,19 @@
 # Changelog
 
+## [v0.8.0] - KPI Queries
+
+### Added
+
+- Added `03_kpi_queries.sql` to measure overall advertising campaign performance.
+- Implemented campaign volume KPIs, including total campaigns, impressions, clicks, and conversions.
+- Added financial KPIs such as total spend, revenue, profit, overall ROAS, and overall CPA.
+- Added marketing KPIs, including overall CTR, CPC, and CPM.
+- Added conversion KPIs, including overall conversion rate and revenue per conversion.
+- Created an executive dashboard that consolidates key business and marketing metrics into a single query.
+- Used weighted KPI calculations based on aggregate totals to provide accurate business insights.
+- Applied `NULLIF()` safeguards to prevent divide-by-zero errors in KPI calculations.
+- Organized queries into well-documented sections for improved readability and maintainability.
+
 ## [v0.7.0] - SQL Validation
 
 ### Added
